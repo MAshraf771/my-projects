@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #121212;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: #fff;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+button {
+  cursor: pointer;
+}
+.container {
+  width: 350px;
+  min-height: 350px;
+  background-color: #1e1e1e;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+h1 {
+  text-align: center;
+}
+
+.input-Sec {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+input {
+  width: 70%;
+  height: 50px;
+  background-color: #333333;
+  padding: 2px;
+  color: #ffff;
+  font-size: 20px;
+  outline: none;
+  border: none;
+  border-radius: 4px;
+  -webkit-border-radius:;
+  -moz-border-radius:;
+  -ms-border-radius:;
+  -o-border-radius:;
+}
+
+.add-Task-btn {
+  background-color: rgb(17, 32, 238);
+  color: #ffff;
+  border: none;
+  padding: 16px 17px;
+  border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  -ms-border-radius: 4px;
+  -o-border-radius: 4px;
+}
+
+.list {
+  padding: 16px;
+}
+ul li {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #333333;
+  padding: 10px;
+}
+ul li + li {
+  margin-top: 10px;
+}
+
+.item {
+}
+span {
+  font-size: 20px;
+}
+
+li button {
+  padding: 5px 10px;
+  background-color: red;
+  color: #ffff;
+  border: none;
+}
+
+.completed {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  background-color: #121212;
+  color: #fbfbfb;
+}
+
+.completed button{
+    color: #fbfbfb;
+
+}

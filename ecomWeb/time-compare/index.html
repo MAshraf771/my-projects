@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script src="./script.js" defer></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    }
+
+    body {
+      background-color: bisque;
+    }
+
+    p {
+      font-size: 30px;
+    }
+
+    form {
+      display: flex;
+      /* flex-direction: column;
+        gap: 20px; */
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .form-cont {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    input {
+      height: 40px;
+      width: 300px;
+    }
+
+    label {
+      text-align: center;
+    }
+
+    span {
+      text-align: center;
+      font-size: 50px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    button {
+      border-radius: 20px;
+      height: 60px;
+      background-color: rgb(140, 224, 15);
+      border: none;
+      transition: all 0.3s linear;
+      font-size: 35px;
+      font-weight: 400;
+    }
+
+    button:hover {
+      background-color: green;
+      color: #fff;
+    }
+
+    h1 {
+      text-align: center;
+      font-family: sans-serif;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <br />
+  <h1>Compare the Date</h1>
+  <br />
+  <br />
+  <br />
+  <form>
+    <div class="form-cont">
+      <label for="">user1</label>
+      <input type="text" id="input" placeholder="DD/MM/YY HH:MM" value="03/08/2025 08:23" class="us1" />
+      <br />
+      <span>vs</span><br />
+      <label for="">user2</label>
+
+      <input type="text" id="input" placeholder="DD/MM/YY HH:MM" value="13/04/2007 05:10" class="us2" />
+      <br />
+      <button class="convert-btn">compare</button>
+
+      <p></p>
+    </div>
+  </form>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>todolist</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+  <div id="main">
+
+    <div class="container one">
+      <h1>Add Product</h1>
+      <div class="input-Sec">
+        <input type="text" class="name-input" placeholder="product name..." />
+        <input type="number" class="price-input" placeholder="enter price" />
+        <button class="add-Task-btn">Add cart</button>
+      </div>
+      <div class="product-sec">
+        <p class="hidden my-cart">cart is empty...</p>
+      </div>
+    </div>
+
+    <div class="container second">
+      <h1>products</h1>
+
+      <div class="product-list">
+        <p class="hidden empty-p">product is not found...</p>
+      </div>
+
+      <div class="cart-total hidden">
+        <p>total: <span class="total-price">$00.00</span></p>
+        <button class="checkbtn">checkout</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
